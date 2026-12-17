@@ -16,7 +16,7 @@
         <mxCell id="eYr9gTzIrz7aeLackYp0-6" value="数据模型" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="30" y="150" width="100" height="40" as="geometry" />
         </mxCell>
-        <mxCell id="eYr9gTzIrz7aeLackYp0-8" value="数据模型" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+        <mxCell id="eYr9gTzIrz7aeLackYp0-8" value="指标集" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="30" y="270" width="100" height="40" as="geometry" />
         </mxCell>
       </root>
