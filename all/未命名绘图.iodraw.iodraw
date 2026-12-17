@@ -40,8 +40,14 @@
         <mxCell id="eYr9gTzIrz7aeLackYp0-16" value="一键生成指标集" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="400" y="150" width="100" height="40" as="geometry" />
         </mxCell>
+        <mxCell id="eYr9gTzIrz7aeLackYp0-21" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="eYr9gTzIrz7aeLackYp0-18" target="eYr9gTzIrz7aeLackYp0-20">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
         <mxCell id="eYr9gTzIrz7aeLackYp0-18" value="定义指标" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="210" y="270" width="100" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="eYr9gTzIrz7aeLackYp0-20" value="定义指标" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="390" y="270" width="100" height="40" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
