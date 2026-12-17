@@ -13,6 +13,9 @@
         <mxCell id="eYr9gTzIrz7aeLackYp0-9" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="eYr9gTzIrz7aeLackYp0-6" target="eYr9gTzIrz7aeLackYp0-8">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
+        <mxCell id="eYr9gTzIrz7aeLackYp0-13" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="eYr9gTzIrz7aeLackYp0-6" target="eYr9gTzIrz7aeLackYp0-12">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
         <mxCell id="eYr9gTzIrz7aeLackYp0-6" value="数据模型" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="30" y="150" width="100" height="40" as="geometry" />
         </mxCell>
@@ -24,6 +27,9 @@
         </mxCell>
         <mxCell id="eYr9gTzIrz7aeLackYp0-10" value="创建G01报表" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="30" y="390" width="100" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="eYr9gTzIrz7aeLackYp0-12" value="" style="whiteSpace=wrap;html=1;rounded=1;" vertex="1" parent="1">
+          <mxGeometry x="200" y="140" width="120" height="60" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
