@@ -52,6 +52,9 @@
         <mxCell id="eYr9gTzIrz7aeLackYp0-23" value="&lt;span style=&quot;color: rgb(73, 99, 87); font-family: &amp;quot;Microsoft YaHei&amp;quot;, &amp;quot;PingFang SC&amp;quot;, &amp;quot;Helvetica Neue&amp;quot;, Arial, sans-serif; font-size: 13px; font-weight: 600; text-align: left; white-space: nowrap; background-color: rgb(237, 243, 239);&quot;&gt;指标类型&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="380" y="350" width="100" height="40" as="geometry" />
         </mxCell>
+        <mxCell id="eYr9gTzIrz7aeLackYp0-24" value="&lt;span style=&quot;color: rgb(73, 99, 87); font-family: &amp;quot;Microsoft YaHei&amp;quot;, &amp;quot;PingFang SC&amp;quot;, &amp;quot;Helvetica Neue&amp;quot;, Arial, sans-serif; font-size: 13px; font-weight: 600; text-align: left; white-space: nowrap; background-color: rgb(237, 243, 239);&quot;&gt;指标类型&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="390" y="420" width="100" height="40" as="geometry" />
+        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
