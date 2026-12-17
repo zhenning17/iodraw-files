@@ -28,6 +28,9 @@
         <mxCell id="eYr9gTzIrz7aeLackYp0-8" value="指标集" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="30" y="270" width="100" height="40" as="geometry" />
         </mxCell>
+        <mxCell id="eYr9gTzIrz7aeLackYp0-27" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="eYr9gTzIrz7aeLackYp0-10" target="eYr9gTzIrz7aeLackYp0-26">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
         <mxCell id="eYr9gTzIrz7aeLackYp0-10" value="创建G01报表" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="30" y="630" width="100" height="40" as="geometry" />
         </mxCell>
@@ -57,6 +60,12 @@
         </mxCell>
         <mxCell id="eYr9gTzIrz7aeLackYp0-25" value="&lt;span style=&quot;color: rgb(73, 99, 87); font-family: &amp;quot;Microsoft YaHei&amp;quot;, &amp;quot;PingFang SC&amp;quot;, &amp;quot;Helvetica Neue&amp;quot;, Arial, sans-serif; font-size: 13px; font-weight: 600; text-align: left; white-space: nowrap; background-color: rgb(237, 243, 239);&quot;&gt;指标取数据规则&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="380" y="470" width="100" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="eYr9gTzIrz7aeLackYp0-26" value="创建G01报表" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="210" y="630" width="100" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="eYr9gTzIrz7aeLackYp0-28" value="&lt;span style=&quot;color: rgb(73, 99, 87); font-family: &amp;quot;Microsoft YaHei&amp;quot;, &amp;quot;PingFang SC&amp;quot;, &amp;quot;Helvetica Neue&amp;quot;, Arial, sans-serif; font-size: 13px; font-weight: 600; text-align: left; white-space: nowrap; background-color: rgb(237, 243, 239);&quot;&gt;指标取数据规则&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="390" y="480" width="100" height="40" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
