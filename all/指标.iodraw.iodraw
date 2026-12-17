@@ -29,7 +29,7 @@
           <mxGeometry x="30" y="270" width="100" height="40" as="geometry" />
         </mxCell>
         <mxCell id="eYr9gTzIrz7aeLackYp0-10" value="创建G01报表" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="30" y="530" width="100" height="40" as="geometry" />
+          <mxGeometry x="30" y="630" width="100" height="40" as="geometry" />
         </mxCell>
         <mxCell id="eYr9gTzIrz7aeLackYp0-17" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="eYr9gTzIrz7aeLackYp0-14" target="eYr9gTzIrz7aeLackYp0-16">
           <mxGeometry relative="1" as="geometry" />
