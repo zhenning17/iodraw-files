@@ -83,8 +83,8 @@
         <mxCell id="eYr9gTzIrz7aeLackYp0-43" value="业务属性" style="rounded=1;whiteSpace=wrap;html=1;horizontal=1;" vertex="1" parent="1">
           <mxGeometry x="500" y="240" width="100" height="40" as="geometry" />
         </mxCell>
-        <mxCell id="eYr9gTzIrz7aeLackYp0-46" value="业务属性" style="rounded=1;whiteSpace=wrap;html=1;horizontal=1;" vertex="1" parent="1">
-          <mxGeometry x="510" y="250" width="100" height="40" as="geometry" />
+        <mxCell id="eYr9gTzIrz7aeLackYp0-46" value="业务分类" style="rounded=1;whiteSpace=wrap;html=1;horizontal=1;" vertex="1" parent="1">
+          <mxGeometry x="500" y="300" width="100" height="40" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
