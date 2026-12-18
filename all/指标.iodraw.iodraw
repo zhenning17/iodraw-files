@@ -95,6 +95,9 @@
         <mxCell id="eYr9gTzIrz7aeLackYp0-49" value="指标名称" style="rounded=1;whiteSpace=wrap;html=1;horizontal=1;" vertex="1" parent="1">
           <mxGeometry x="680" y="300" width="100" height="40" as="geometry" />
         </mxCell>
+        <mxCell id="eYr9gTzIrz7aeLackYp0-50" value="指标类型" style="rounded=1;whiteSpace=wrap;html=1;horizontal=1;" vertex="1" parent="1">
+          <mxGeometry x="680" y="360" width="100" height="40" as="geometry" />
+        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
