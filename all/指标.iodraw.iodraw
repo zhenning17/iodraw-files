@@ -39,7 +39,7 @@
         <mxCell id="eYr9gTzIrz7aeLackYp0-17" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;horizontal=1;" edge="1" parent="1" source="eYr9gTzIrz7aeLackYp0-14" target="eYr9gTzIrz7aeLackYp0-16">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="eYr9gTzIrz7aeLackYp0-14" value="数据库物理表映射规则（指标唯独）" style="rounded=1;whiteSpace=wrap;html=1;horizontal=1;" vertex="1" parent="1">
+        <mxCell id="eYr9gTzIrz7aeLackYp0-14" value="数据库物理表字段映射规则（指标维度）" style="rounded=1;whiteSpace=wrap;html=1;horizontal=1;" vertex="1" parent="1">
           <mxGeometry x="320" y="160" width="100" height="40" as="geometry" />
         </mxCell>
         <mxCell id="eYr9gTzIrz7aeLackYp0-16" value="一键生成指标集" style="rounded=1;whiteSpace=wrap;html=1;horizontal=1;" vertex="1" parent="1">
