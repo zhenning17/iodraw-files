@@ -22,7 +22,7 @@
         <mxCell id="eYr9gTzIrz7aeLackYp0-11" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;horizontal=1;" edge="1" parent="1" source="eYr9gTzIrz7aeLackYp0-8" target="eYr9gTzIrz7aeLackYp0-10">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="eYr9gTzIrz7aeLackYp0-19" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;horizontal=1;" edge="1" parent="1" source="eYr9gTzIrz7aeLackYp0-8" target="eYr9gTzIrz7aeLackYp0-18">
+        <mxCell id="eYr9gTzIrz7aeLackYp0-19" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;horizontal=1;endArrow=open;endFill=0;" edge="1" parent="1" source="eYr9gTzIrz7aeLackYp0-8" target="eYr9gTzIrz7aeLackYp0-18">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="eYr9gTzIrz7aeLackYp0-8" value="指标集" style="rounded=1;whiteSpace=wrap;html=1;horizontal=1;" vertex="1" parent="1">
