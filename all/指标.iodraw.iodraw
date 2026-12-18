@@ -83,7 +83,7 @@
         <mxCell id="eYr9gTzIrz7aeLackYp0-40" value="ETL数据加工插入到目标表" style="rounded=1;whiteSpace=wrap;html=1;horizontal=1;" vertex="1" parent="1">
           <mxGeometry x="-50" y="40" width="100" height="40" as="geometry" />
         </mxCell>
-        <mxCell id="eYr9gTzIrz7aeLackYp0-43" value="定义指标" style="rounded=1;whiteSpace=wrap;html=1;horizontal=1;" vertex="1" parent="1">
+        <mxCell id="eYr9gTzIrz7aeLackYp0-43" value="业务属性" style="rounded=1;whiteSpace=wrap;html=1;horizontal=1;" vertex="1" parent="1">
           <mxGeometry x="490" y="280" width="100" height="40" as="geometry" />
         </mxCell>
       </root>
